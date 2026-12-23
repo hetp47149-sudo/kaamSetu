@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+backend/venv*/
+venv/
+.venv/
+env/
+ENV/
+
+# Django & Media
+*.sqlite3
+backend/db.sqlite3
+backend/staticfiles/
+staticfiles/
+media/private/
+media/kyc/
+media/documents/
+*.log
+
+# Sensitive Credentials & Secrets (Keep .env.example tracked)
+.env
+*.env
+*.sql
+*.dump
+backend/firebase-service-account.json
+*-firebase-adminsdk-*.json
+.tunnel-url
+
+# Temporary and legacy backup files
+corrupt_backup/
+query
+*.swp
+*.bak
+*~
+Thumbs.db
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Build and Distribution Archives
+dist/
+build/
+*.egg-info/
+KaamSetu-transfer.zip
+*.zip
+
+# User-uploaded media and private documents
+backend/media/
